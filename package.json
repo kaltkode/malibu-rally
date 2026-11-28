@@ -1,0 +1,28 @@
+{
+  "name": "rallygame",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based 3D rally time-attack game (three.js, zero-backend, runs locally)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "test:browser": "bash tests/browser/run.sh",
+    "test:all": "npm run test && npm run test:browser",
+    "shots": "node tests/browser/stageshots.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "marked": "^18.3.0",
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "vite": "^7.0.0",
+    "vitest": "^5.1.2"
+  }
+}

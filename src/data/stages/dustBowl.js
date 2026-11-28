@@ -1,0 +1,75 @@
+/**
+ * Dust Bowl — wide open desert. Long straights, huge braking zones, loose dirt that
+ * rewards committing to a slide early and riding it all the way through.
+ */
+export default {
+  id: 'dust-bowl',
+  name: 'Dust Bowl',
+  blurb: 'Wide, loose and very fast. Brake earlier than you think.',
+  seed: 909,
+
+  terrain: {
+    size: 1024,
+    resolution: 257,
+    amplitude: 22,
+    featureSize: 500,
+    octaves: 4,
+    gain: 0.48,
+    lacunarity: 2,
+    ridged: 0,
+  },
+
+  road: { smoothWindow: 13, maxGradient: 0.09, maxCutFill: 10 },
+  offTrackSurface: 'scrub',
+  shoulder: 9,
+  checkpoints: 5,
+
+  mood: {
+    skyTop: 0x3f7fc0,
+    skyBottom: 0xe8d2a6,
+    sunColor: 0xffe3b0,
+    sunIntensity: 3.0,
+    hemiSky: 0xcfd9e8,
+    hemiGround: 0x9a7a4f,
+    sunAzimuth: 5.1,
+    sunElevation: 0.68,
+    fogColor: 0xdcc9a6,
+    fogDensity: 0.0026,
+  },
+
+  scenery: { treeDensity: 0.12, rockDensity: 1.2, treeType: 'scrub' },
+
+  controlPoints: [
+    { x: -460, z: -430, width: 15, surface: 'dirt' },
+    { x: -350, z: -438, width: 15, surface: 'dirt' },
+    { x: -240, z: -425, width: 15, surface: 'dirt' },
+    { x: -130, z: -440, width: 14, surface: 'gravel' },
+    { x: -20, z: -452, width: 14, surface: 'gravel' },
+    { x: 90, z: -440, width: 14, surface: 'dirt' },
+    { x: 200, z: -418, width: 15, surface: 'dirt' },
+    { x: 310, z: -412, width: 15, surface: 'dirt' },
+    { x: 400, z: -382, width: 13, surface: 'dirt' },
+    { x: 455, z: -320, width: 12, surface: 'gravel' },
+    { x: 462, z: -248, width: 12, surface: 'gravel' },
+    { x: 420, z: -188, width: 13, surface: 'dirt' },
+    { x: 340, z: -158, width: 15, surface: 'dirt' },
+    { x: 230, z: -148, width: 16, surface: 'dirt' },
+    { x: 115, z: -156, width: 16, surface: 'dirt' },
+    { x: 0, z: -170, width: 15, surface: 'dirt' },
+    { x: -115, z: -168, width: 14, surface: 'gravel' },
+    { x: -230, z: -150, width: 14, surface: 'gravel' },
+    { x: -340, z: -142, width: 14, surface: 'dirt' },
+    { x: -430, z: -108, width: 13, surface: 'dirt' },
+    { x: -468, z: -40, width: 12, surface: 'dirt' },
+    { x: -452, z: 32, width: 12, surface: 'gravel' },
+    { x: -395, z: 82, width: 13, surface: 'gravel' },
+    { x: -305, z: 108, width: 15, surface: 'dirt' },
+    { x: -195, z: 120, width: 16, surface: 'dirt' },
+    { x: -80, z: 112, width: 16, surface: 'dirt' },
+    { x: 35, z: 96, width: 15, surface: 'dirt' },
+    { x: 150, z: 100, width: 15, surface: 'dirt' },
+    { x: 265, z: 122, width: 14, surface: 'gravel' },
+    { x: 370, z: 150, width: 14, surface: 'gravel' },
+    { x: 450, z: 198, width: 13, surface: 'dirt' },
+  ],
+};

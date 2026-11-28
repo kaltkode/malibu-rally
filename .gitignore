@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output — GitHub Actions builds this, it is never committed
+dist/
+.vite/
+
+# generated: rebuild with `node tools/build-spec-page.mjs`
+spec-book.html
+
+# per-machine Claude Code settings
+.claude/settings.local.json
+
+# logs and local noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Windows "mark of the web" artifacts, created when files are copied in through WSL.
+# The colon in the filename is illegal on Windows and macOS and breaks clones there.
+*:Zone.Identifier
